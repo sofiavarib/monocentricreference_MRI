@@ -1,0 +1,38 @@
+brotlicffi @ file:///home/task_179300674384324/croot/brotlicffi_1793006772968/work
+certifi @ file:///home/task_179300541075950/croot/certifi_1793006633205/work/certifi
+cffi @ file:///home/task_178669697820872/croot/cffi_1786697024080/work
+charset-normalizer @ file:///home/task_Q9a5_kHMS3G4o_0/croot/charset-normalizer_1782917571308/work
+cloudpickle==3.1.3
+filelock @ file:///home/task_179145600321924/croot/filelock_1791456039464/work
+gmpy2 @ file:///home/task_JHzN6ChaSweWm_0/croot/gmpy2_1786359492145/work
+idna @ file:///home/task_179136509341010/croot/idna_1791365133482/work
+Jinja2 @ file:///home/task_178782618118437/croot/jinja2_1787826207241/work
+joblib==1.6.0
+MarkupSafe @ file:///home/task_178239083592213/croot/markupsafe_1782390866578/work
+mkl-service @ file:///home/task_179140489840356/croot/mkl-service_1791404938459/work
+mkl_fft @ file:///home/task_179249778113920/croot/mkl_fft_1792497990368/work
+mkl_random @ file:///home/task_179140480066266/croot/mkl_random_1791404850340/work
+mpmath @ file:///croot/mpmath_1690848262763/work
+networkx @ file:///croot/networkx_1737039604450/work
+numpy @ file:///home/task_177619032023410/croot/numpy_and_numpy_base_1776190368994/work/dist/numpy-2.2.5-cp310-cp310-linux_x86_64.whl#sha256=0148211ba260b4bb27c3ceaa36d0a564fda110f5e80228fa1a30b81ba4e6f53b
+nvidia-cuda-nvcc-cu11==11.8.89
+packaging==26.3
+pandas==2.3.3
+pillow @ file:///home/task_177797437225559/croot/pillow_1777974404640/work
+pycparser @ file:///home/task_179207262359474/croot/pycparser_1792072654078/work
+PySocks @ file:///home/task_179002166134736/croot/pysocks_1790021687774/work
+python-dateutil==3.0.0
+pytz==2026.6
+requests @ file:///home/task_179138595323439/croot/requests_1791386606304/work
+scikit-learn==1.7.2
+scipy==1.15.3
+six==1.17.0
+sympy @ file:///home/task_176476278707978/conda-bld/sympy_1764762918518/work
+threadpoolctl==3.8.0
+torch==2.0.0
+torchaudio==2.0.0
+torchvision==0.15.0
+triton==2.0.0
+typing_extensions @ file:///home/task_RzaU2jf7Rwecl_0/croot/typing_extensions_1784100995749/work
+tzdata==2026.6
+urllib3 @ file:///home/task_179070115098262/croot/urllib3_1790701181098/work
